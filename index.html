@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Food Ordering System</title>
+    <style>
+        :root {
+            --main-red: #E84A5F; 
+            --light-pink: #F8EDED; 
+            --text-color: #4A4A4A;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--light-pink);
+            color: var(--text-color);
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid var(--main-red); 
+            border-radius: 10px;
+        }
+        h1 {
+            font-family: 'Georgia', serif; 
+            font-size: 2.2em;
+            color: var(--main-red);
+            text-align: center;
+            margin-bottom: 5px;
+        }
+        h3 {
+            text-align: left;
+            margin-top: 20px;
+            border-bottom: 2px solid var(--main-red);
+            padding-bottom: 5px;
+        }
+        input[type="text"] {
+            width: 90%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid var(--main-red);
+            border-radius: 5px;
+        }
+        button {
+            background-color: var(--main-red);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #D3394E; 
+        }
+        #show {
+            font-weight: bold;
+            color: var(--main-red);
+            margin-top: 15px;
+            padding-top: 10px;
+            border-top: 1px dashed var(--main-red);
+        }
+    </style>
+</head>
+<body>
+    <h1>Food Ordering System</h1>
+    
+    <h3>Menu:</h3>
+    <input type="checkbox" id="item1" value=79.99>Carbonara<br>
+    <input type="checkbox" id="item2" value=50>Garlic Bread<br>
+    <input type="checkbox" id="item3" value=150>Caesar Salad<br>
+    <input type="checkbox" id="item4" value=30>Iced Tea<br>
+    <input type="checkbox" id="item5" value=20>Sparkling Water<br>
+
+    <h3>Customer Details:</h3>
+    <input type="text" id="customer" placeholder="Customer Name"><br>
+    <input type="text" id="address" placeholder="Address"><br>
+    <input type="text" id="contact_number" placeholder="Contact Number"><br>
+    
+    <button type="submit" py-click="create_order" onclick="order()">Create Order</button><br><br>
+    
+    <div id="order_output1"></div>
+    <div id="order_output2"></div>
+    <div id="order_output3"></div>
+    <div id="show"></div>
+    
+    <script type="py" src="main.py"></script>
+</body>
+</html>
